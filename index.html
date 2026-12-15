@@ -176,6 +176,12 @@
       #hero .hero-bg::after { background: linear-gradient(180deg, rgba(18,13,10,0.55) 0%, rgba(18,13,10,0.45) 35%, rgba(18,13,10,0.9) 62%, rgba(18,13,10,0.98) 100%); }
     }
   </style>
+<style>/* 바르고 CI */
+.nav-logo{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.nav-logo .ci{height:24px;width:auto;display:block}
+.nav-logo span{font-size:13px;letter-spacing:.12em}
+.footer-logo .ci-lockup{height:52px;width:auto;display:block}
+</style>
 </head>
 <body>
 
@@ -184,7 +190,7 @@
   <button id="top-btn" type="button" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
   <nav>
-    <div class="nav-logo">BARGO<span>_LAB</span></div>
+    <a class="nav-logo" href="/" aria-label="바르고 LAB 홈"><img class="ci" src="/assets/bargo-ci-white.svg" alt="바르고" width="74" height="24"><span>LAB</span></a>
     <div class="nav-links">
       <a href="#games" class="nav-cta">게임</a>
       <a href="#apps" class="nav-cta">앱</a>
@@ -450,7 +456,7 @@
   </section>
 
   <footer>
-    <div class="footer-logo">BARGO<span>_LAB</span></div>
+    <div class="footer-logo"><img class="ci-lockup" src="/assets/bargo-ci-lockup-white.svg" alt="콘텐츠·관광·AI 바르고 Bargo Co., Ltd." width="109" height="52"></div>
     <div class="footer-info">
       게임과 앱 허브 · 주식회사 바르고<br>
       경남콘텐츠기업지원센터 입주기업 · 경상남도 김해시 관동로 14<br>
